@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:7c3aed,100:06b6d4&height=180&section=header&text=ROHIT%20BHOYAR&fontSize=42&fontColor=ffffff&animation=twinkling" alt="Header Banner" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=640&lines=Cybersecurity+%26+Network+Defense;Web+App+Pentesting+%7C+OWASP+Top+10;Python+%26+Bash+Security+Automation" alt="Typing animation" />
 </p>
 
 STEP_IN :
