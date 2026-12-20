@@ -1,77 +1,44 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=150&color=gradient&text=ROHIT%20BHOYAR&animation=fadeIn&textBg=false" alt="Rohit Bhoyar Banner" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FF88&center=true&vCenter=true&width=750&lines=B.Tech+IT+Student+(Class+of+2027);Cybersecurity+%26+Network+Security;Web+App+%26+Network+Pentesting;Python+%26+Bash+Security+Automation;CTF+Player+%7C+Threat+Analysis" alt="Typing animation" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:001f2d,100:00f5d4&height=220&section=header&text=ROHIT%20BHOYAR&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=CYBERSECURITY%20%E2%80%A2%20OFFENSIVE%20SEC%20%E2%80%A2%20AUTOMATION&descAlignY=62&descSize=16&animation=fadeIn" alt="Rohit Bhoyar Hero Banner" />
 
 <br>
 
-![](https://img.shields.io/badge/B.Tech-IT-111111?style=for-the-badge&logo=academia&logoColor=white)
-![](https://img.shields.io/badge/Focus-Cybersecurity-00ff88?style=for-the-badge)
-![](https://img.shields.io/badge/Role-Security%20Enthusiast-ff3c78?style=for-the-badge)
-![](https://img.shields.io/badge/Location-Nagpur%2C%20Maharashtra-3366ff?style=for-the-badge)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=20&duration=2600&pause=900&color=00F5D4&center=true&vCenter=true&width=700&lines=%3E_++PENETRATION+TESTING+%26+RECON;%3E_++WEB+APP+SECURITY+%7C+OWASP+TOP+10;%3E_++SOC+%26+INTRUSION+DETECTION+(NIDS);%3E_++PYTHON+%26+AI+SECURITY+AUTOMATION" alt="Typing animation" />
+
+<br><br>
+
+![Focus](https://img.shields.io/badge/FOCUS-CYBERSECURITY-00F5D4?style=for-the-badge&labelColor=0d1117)
+![Degree](https://img.shields.io/badge/B.TECH-IT%20'27-00B4D8?style=for-the-badge&labelColor=0d1117)
+![Base](https://img.shields.io/badge/BASE-NAGPUR%20%2F%20PUNE-7C3AED?style=for-the-badge&labelColor=0d1117)
+![Status](https://img.shields.io/badge/STATUS-OPEN%20TO%20INTERNSHIPS-22C55E?style=for-the-badge&labelColor=0d1117)
 
 </div>
 
----
-# STEP_IN :
+<br>
 
-```js
-const rohit = {
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider">
+
+### ```// 01. DOSSIER```
+
+```ts
+const cyberrex = {
+  alias: "cyberrex-02",
   name: "Rohit Bhoyar",
-  role: "Cybersecurity & Network Security Enthusiast",
-  education: "B.Tech IT | Nagpur Institute of Technology (2027)",
-  location: "Nagpur, Maharashtra",
-  languages: ["Python", "Bash", "C++", "SQL", "HTML/CSS"],
-  specialization: [
-    "Penetration Testing & Reconnaissance",
-    "Web Application Security (OWASP Top 10)",
-    "Network Security & Intrusion Detection",
-    "Vulnerability Assessment & Log Analysis"
-  ],
-  currentMission: "Securing infrastructure, automating recon, and hunting vulnerabilities",
-  projects: [
-    "Network Intrusion Detection System (NIDS)",
-    "Web Application Vulnerability Assessment",
-    "Automated Port Scanner & Vulnerability Mapper"
-  ]
+  track: "Offensive Security & Network Defense",
+  education: "B.Tech IT — Nagpur Institute of Technology (2027)",
+  dailyGrind: ["TryHackMe", "CTF Labs", "Recon Automation"],
+  mission: "Break things ethically. Build defenses that hold."
 };
+Certifications:
+  - DCSC  | Web Application Penetration Testing (Nov 2026)
+  - MKCL  | KLIC Certificate in Cyber Security (82% | Jun 2026)
+  - Cisco | Introduction to Cybersecurity
 
-Education:
-  Degree: B.Tech in Information Technology
-  Institute: Nagpur Institute of Technology, Nagpur
-  ExpectedGraduation: 2027
+Frameworks:
+  - OWASP Top 10 · PTES · MITRE ATT&CK · CVSS / CVE
 
-Seeking: Cybersecurity & InfoSec Roles
-
-Focus:
-  - Penetration Testing & Reconnaissance
-  - Web Application Security (OWASP Top 10)
-  - Network Traffic Analysis & Intrusion Detection
-  - Security Automation (Python & Bash)
-
-CurrentProjects:
-  - Network Intrusion Detection System (NIDS) using Snort & Python
-  - Automated Port Scanner & Vulnerability Mapper (Python, Nmap API)
-  - Web App Pentesting & Remediation (DVWA, PortSwigger Academy)
-
-  Certifications:
-  - Cisco: Introduction to Cybersecurity
-  - DCSC: Drop Certified Security Course - Web Application Penetration Testing (Nov 2026)
-  - MKCL: KLIC Certificate in Cyber Security (82% | Jun 2026)
-
-Frameworks & Standards:
-  - OWASP Testing Guide & OWASP Top 10
-  - PTES
-  - MITRE ATT&CK
-  - CVSS & CVE/NVD
-
-Activities:
-  - Peer Learning Sessions on Network Security & Ethical Hacking (NIT Nagpur)
-  - Active Participant in Capture The Flag (CTF) Competitions
-
-Learning:
-  - Advanced Privilege Escalation (Linux & Windows)
-  - Incident Response & Log Analysis
-  - Cloud Security (AWS) & Active Directory Attacks
-  
+Currently Mastering:
+  - Linux & Windows Privilege Escalation
+  - Threat Hunting & Incident Response
+  - AWS Security & Active Directory
