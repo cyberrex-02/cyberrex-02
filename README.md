@@ -37,3 +37,27 @@ const rohit = {
         "Automated Port Scanner & Vulnerability Mapper"
     ],
 };
+Education:
+  Degree: "B.Tech in Information Technology"
+  Institute: "Nagpur Institute of Technology, Nagpur"
+  ExpectedGraduation: 2027
+
+Focus:
+  - Network Security & Threat Analysis
+  - Web Application Penetration Testing
+  - Vulnerability Assessment & Incident Response
+  - Security Automation (Python & Bash)
+
+CurrentProjects:
+  - Network Intrusion Detection System (NIDS)
+  - Web Application Vulnerability Assessment (DVWA, PortSwigger Academy)
+  - Automated Port Scanner & Vulnerability Mapper (Python, Nmap API)
+
+  
+Frameworks & Standards:
+  - OWASP Testing Guide & OWASP Top 10
+  - PTES
+  - MITRE ATT&CK
+  - CVSS & CVE/NVD
+
+  
